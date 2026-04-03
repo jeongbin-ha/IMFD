@@ -1,0 +1,41 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Jupyter Notebook ──
+.ipynb_checkpoints/
+
+# ── 학습 데이터 (CIFAR-100 등 자동 다운로드) ──
+data/
+
+# ── 실험 결과 (용량 큼, 필요 시 별도 관리) ──
+results/
+*.pth
+*.pt
+
+# ── 로그 ──
+*.log
+wandb/
+runs/
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+
+# ── 가상환경 ──
+venv/
+env/
+.env
